@@ -12,4 +12,4 @@ meaning "extended probe".
  
 EPump is evolved from eprobe system, symbolizing many pumps for various read/write events from file-descriptors or timeout events from the timers.
  
-The newest verion 2.1.8 of EPump library is launched as a high-performance event-driven multi-threaded framework.
+The newest verion 2.1.8 of EPump library was launched on December 15, 2018, as a high-performance event-driven multi-threaded framework.
